@@ -1,6 +1,10 @@
 # City Weather
 
-Look up current conditions by city using vanilla JavaScript and the Fetch API. Press Enter or select the search button. Add a country to narrow the first location match.
+![JavaScript](https://img.shields.io/badge/JavaScript-263447?style=flat&logo=javascript&logoColor=F7DF1E)
+![Fetch API](https://img.shields.io/badge/Fetch_API-315064?style=flat)
+![Open-Meteo](https://img.shields.io/badge/Open--Meteo-315064?style=flat)
+
+Type a city and press Enter to see the weather there now. Search again to compare the temperature, humidity and wind speed in another city.
 
 [Open the weather app](https://weather-applicat0n.netlify.app/)
 
